@@ -1,0 +1,23 @@
+@use "../base";
+
+header {
+  nav {
+    padding: 20px;
+    text-align: center;    
+  a {
+    margin: 0 15px;
+    color: base.$dark-black;
+    text-transform: uppercase;
+    font-weight: bolder;
+    }
+  }
+  .banner {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1100px;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+}

@@ -1,0 +1,25 @@
+@use "../base";
+@use "../layouts/navbar";
+@use "../components/newsletter";
+@use "../components/links";
+@use "../layouts/footer";
+
+h1 {
+    font-size: base.$fs-40;
+    margin: 30px 0;
+    text-align: center;
+    font-family: base.$heading-font, sans-serif;
+  }
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-family: base.$heading-font, sans-serif;
+}
+section {
+  margin: 10px 0;
+}

@@ -1,0 +1,31 @@
+@use "../base";
+
+.newsletter {
+    margin: 50px 0;
+    padding: 30px 20px;
+    border-radius: 8px;
+    background: linear-gradient(45deg, base.$orange-salmon, base.$orange-main);
+    text-align: center;
+    h2 {
+        font-size: base.$fs-30;
+        font-family: base.$heading-font, sans-serif;
+        font-weight: bold;
+    }
+    label, input, form button {
+        display: block;
+        margin: 10px auto;
+    }
+    input {
+        padding: 5px;
+        max-width: 600px;
+        width: 100%;
+    }
+    button {
+        min-width: 125px;
+        padding: 7px 0;
+        background: base.$dark-black;
+        border-radius: 3px;
+        font-size: base.$fs-16;
+        color: base.$white-main;
+    }
+}
